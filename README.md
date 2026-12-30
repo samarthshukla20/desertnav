@@ -2,7 +2,7 @@
 
 > **Production-grade semantic segmentation model for autonomous offroad navigation in desert terrain.**
 >
-> Built for the **Startathon Desert Hackathon** — classifies every pixel of a terrain image into one of 10 environmental categories to enable safe autonomous offroading.
+> Classifies every pixel of a terrain image into one of 10 environmental categories to enable safe autonomous offroading.
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.x-ee4c2c)
@@ -219,7 +219,11 @@ As U-Net handles Semantic Segmentation rather than Instance Segmentation, the mo
 
 ## 📄 License
 
-This project was developed for the **Startathon Desert Hackathon**. Please check with the organizers for dataset licensing and usage terms.
+This project is licensed under the **MIT License**.
+
+You are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of this project, subject to the conditions of the MIT License.
+
+See the [LICENSE](LICENSE) file for the full license text.
 
 ---
 
@@ -227,4 +231,3 @@ This project was developed for the **Startathon Desert Hackathon**. Please check
 
 - [segmentation-models-pytorch](https://github.com/qubvel/segmentation_models.pytorch) by Pavel Iakubovskii
 - [Streamlit](https://streamlit.io/) for the interactive demo framework
-- Hackathon organizers for the Offroad Segmentation dataset
